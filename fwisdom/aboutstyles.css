@@ -1,0 +1,74 @@
+/* This sets the root to 10px (62.5% of 16px) */
+html {
+    font-size: 62.5%;
+}
+
+body {
+    background-color: lightblue;
+    padding-left: 1rem;
+    font-family: sans-serif;
+    font-size: 1.6rem; 
+}
+
+.tittle {
+    color: black;
+    font-size: 3.8rem; 
+    font-family: 'Times New Roman', serif;
+    text-align: center;
+}
+
+.good-list, .bad-list, .tittle2, .tittle3, .text {
+    font-size: 2.5rem; 
+}
+
+.bad-list {
+    color: orange;
+}
+
+.list {
+    display: flex;
+    padding-left: 0.5rem;
+    align-items: center; 
+}
+
+.liststart {
+    color: green;
+    font-size: 3.5rem;
+    padding: 0.25rem; 
+    font-weight: bold;
+}
+
+.list1 {
+    padding-right: 1.5rem; 
+    color: orange;
+}
+
+.list2 {
+    padding-left: 1.5rem; 
+    padding-right: 1rem; 
+    color: orange;
+}
+
+.text {
+    color: red;
+    padding: 0.25rem; 
+}
+
+#end {
+    font-size: 2rem; 
+    padding-bottom: 1.5rem; 
+}
+
+img.image {
+    width: 20rem; 
+    height: auto;
+}
+
+.image {
+    padding-left: 6.5rem; 
+}
+
+.anime {
+    font-size: 1.8rem; 
+    color: black;
+}
