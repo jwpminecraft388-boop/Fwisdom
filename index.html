@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<!-- -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fwisdom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Fwisdom</h1>
+    </header>
+        <p>calculate your needs, saving, and wants.</p>
+    <div class="textbox">
+            <div class="income">
+                <label for="income">Monthly Income:</label>
+                <input type="number" name="income" id="income" placeholder="Monthly Income"  min="0" step="0.01" aria-autocomplete="off">
+            </div>
+                <p>monthly expenses</p>
+            <div class="one">
+                <div class="too">
+                    <div>
+                        <label for="water">Water:</label>
+                        <input type="number" name="water" id="water" placeholder="water bill" min="0" step="0.01" aria-autocomplete="off">
+                    </div>
+                    <div>
+                        <label for="gas">gas:</label>
+                        <input type="number" name="gas" id="gas" placeholder="gas for the house" min="0" step="0.01" aria-autocomplete="off">
+                    </div>
+                    <div>
+                        <label for="lights">lights:</label>
+                        <input type="number" name="lights" id="lights" placeholder="lights bill" min="0" step="0.01" aria-autocomplete="off">
+                    </div>
+                    <div>
+                        <label for="food">food:</label>
+                        <input type="number" name="food" id="food" placeholder="food" min="0" step="0.01" aria-autocomplete="off">
+                    </div>
+                    <div>
+                        <label for="wi-if">wi-fi:</label>
+                        <input type="number" name="wi-if" id="wi-fi" placeholder="wi-fi payment" min="0"  step="0.01" aria-autocomplete="off">
+                    </div>
+                    <div>
+                        <label for="phone">phone:</label>
+                        <input type="number" name="phone" id="phone" placeholder="phone bill" min="0" step="0.01" aria-autocomplete="off">
+                    </div>
+                    <div>
+                        <label for="house">house:</label>
+                        <input type="number" name="house" id="house" placeholder="house payment" min="0" step="0.01" aria-autocomplete="off">
+                    </div>
+                </div>
+                <div class="three">
+                    <div>
+                        <label for="security">security:</label>
+                        <input type="number" name="security" id="security" placeholder="security" min="0" step="0.01" aria-autocomplete="off">
+                    </div>
+                    <div>
+                        <label for="lawn">lawn:</label>
+                        <input type="number" name="lawn" id="lawn" placeholder="lawn care" min="0" step="0.01" aria-autocomplete="off">
+                    </div>
+                    <div>
+                        <label for="car">car:</label>
+                        <input type="number" name="car" id="car" placeholder="car payment" min="0" step="0.01" aria-autocomplete="off">
+                    </div>
+                    <div>
+                        <label for="fuel">fuel:</label>
+                        <input type="number" name="fuel" id="fuel" placeholder="fuel for car" min="0" step="0.01" aria-autocomplete="off">
+                    </div>
+                    <div>
+                        <label for="insurance">insurance:</label>
+                        <input type="number" name="insurance" id="insurance" placeholder="insurance" min="0" step="0.01" aria-autocomplete="off">
+                    </div>
+                    <div>
+                        <label for="other">other:</label>
+                        <input type="number" name="other" id="other" placeholder="other expenses" min="0" step="0.01" aria-autocomplete="off">
+                    </div>
+                </div> 
+                <div id="Results">
+                    <h2 id="results"></h2>
+                    <p id="needs"></p>
+                    <p id="saving"></p>
+                    <p id="wants"></p>
+                    <button id="reset">reset</button>
+                </div>
+            </div>
+             <div class="button">
+                    <button type="submit" id="button">calculate</button>
+            </div>
+    </div>
+    <script src="main.js"></script>
+    <a href="fwisdom/about.html" rel="index.html">about me</a>
+</body>
+</html>
